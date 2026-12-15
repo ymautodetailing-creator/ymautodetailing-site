@@ -21,7 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); -webkit-text-size-adjust: 100%; }
-overflow-x: clip;
+
 body {
   margin: 0;
   background: var(--bg);
