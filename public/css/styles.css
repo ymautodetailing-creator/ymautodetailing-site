@@ -21,6 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); -webkit-text-size-adjust: 100%; }
+overflow-x: clip;
 body {
   margin: 0;
   background: var(--bg);
@@ -338,9 +339,9 @@ svg { width: 1.15em; height: 1.15em; fill: currentColor; flex: none; }
   .main-nav {
     position: fixed; top: var(--header-h); left: 0; right: 0; height: calc(100dvh - var(--header-h));  background: var(--bg); flex-direction: column; align-items: stretch;
     padding: 20px 16px 120px; gap: 20px; overflow-y: auto;
-    transform: translateX(100%); visibility: hidden; transition: transform .25s, visibility .25s;
+   display: none; visibility: hidden; transition: transform .25s, visibility .25s;
   }
-  .nav-open .main-nav { transform: none; visibility: visible; }
+  .nav-open .main-nav { display: flex: transform: none; visibility: visible; }
   .main-nav > ul { flex-direction: column; gap: 0; }
   .main-nav > ul > li > a, .dropdown-toggle { padding: 14px 6px; font-size: 1.1rem; width: 100%; border-bottom: 1px solid var(--border); border-radius: 0; }
   .dropdown { position: static; opacity: 1; visibility: visible; transform: none; display: none; box-shadow: none; border: 0; background: transparent; padding: 0 0 0 12px; }
