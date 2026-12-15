@@ -13,14 +13,14 @@ const services = [
     href: '/paint-correction-orlando',
     img: 'polishing-black-c8-corvette-ceramic-coating-prep',
     title: 'Paint Correction',
-    from: 'From $395',
+    from: 'From $400',
     text: 'Machine polishing that removes swirls, light scratches and oxidation.',
   },
   {
     href: '/full-detail',
     img: 'detailing-door-brush-interior-cleaning-portrait',
     title: 'Full Detailing',
-    from: 'From $100',
+    from: 'From $200',
     text: 'Interior, exterior or both, done right in your driveway.',
   },
 ];
