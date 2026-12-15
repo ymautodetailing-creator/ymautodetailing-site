@@ -1,0 +1,16 @@
+{
+  "name": "ym-auto-detailing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "optimize-images": "node scripts/optimize-images.mjs",
+    "preview": "node build.mjs && npx --yes serve@14.2.4 dist -l 4321",
+    "deploy": "node build.mjs && wrangler deploy"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "wrangler": "^4.170.0"
+  }
+}
