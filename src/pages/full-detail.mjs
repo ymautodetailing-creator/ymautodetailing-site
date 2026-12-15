@@ -92,7 +92,7 @@ ${hero({
         <span class="ribbon">Most Popular</span>
         <h3>Full Detail</h3>
         <p class="starting">Starting at:</p>
-        ${tiers([200, 250, 300])}
+        ${tiers([200, 240, 280])}
         <h4>Interior</h4>
         ${checklist(interior)}
         <h4>Exterior</h4>
@@ -103,7 +103,7 @@ ${hero({
       <article class="package">
         <h3>Interior Only</h3>
         <p class="starting">Starting at:</p>
-        ${tiers([150, 175, 200])}
+        ${tiers([140, 160, 180])}
         <h4>This service includes:</h4>
         ${checklist(interior)}
         ${addOns}
