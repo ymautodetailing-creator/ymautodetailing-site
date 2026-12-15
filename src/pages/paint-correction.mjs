@@ -45,7 +45,7 @@ ${hero({
       <article class="package">
         <h3>Level 1 Paint Enhancement</h3>
         <p class="starting">Starting at:</p>
-        ${tiers([395, 495, 595])}
+        ${tiers([400, 500, 600])}
         <h4>This service includes:</h4>
         ${checklist([...base, '1 step (or stage) polishing', 'We aim for 50%+ defect removal', 'Includes paint sealant', upgrade])}
         ${bookBtn('Schedule Online Now', 'btn btn-primary btn-block')}
@@ -54,7 +54,7 @@ ${hero({
         <span class="ribbon">Most Correction</span>
         <h3>Level 2 Paint Correction</h3>
         <p class="starting">Starting at:</p>
-        ${tiers([695, 795, 895])}
+        ${tiers([700, 800, 900])}
         <h4>This service includes:</h4>
         ${checklist([...base, '2 step (or stage) compound and polish', 'We aim for 90%+ defect removal', 'Includes paint sealant', 'Apply no-sling tire dressing', upgrade])}
         ${bookBtn('Schedule Online Now', 'btn btn-primary btn-block')}
