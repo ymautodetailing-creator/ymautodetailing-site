@@ -42,33 +42,12 @@ ${hero({
       <div class="info-card social-card"><div><h3>Social Media</h3>${socialLinks()}</div></div>
     </div>
 
-    <form id="quote" class="quote-form" data-web3forms="${esc(site.web3formsKey)}" data-sms="${site.smsHref}" novalidate>
-      <h2>Quick Quote Form</h2>
-      <p class="muted">Tell us about your vehicle and we'll get back to you with a quote.</p>
-      <div class="form-grid">
-        <label>Name*<input name="name" autocomplete="name" required></label>
-        <label>Phone*<input name="phone" type="tel" autocomplete="tel" required></label>
-        <label class="full">Email<input name="email" type="email" autocomplete="email"></label>
-        <label>Vehicle (year, make, model)*<input name="vehicle" placeholder="e.g. 2021 Toyota Camry" required></label>
-        <label>Vehicle size
-          <select name="size">
-            <option>Car</option><option>Mid-Size</option><option>Truck / SUV / Van</option>
-          </select>
-        </label>
-        <label class="full">Service you're interested in*
-          <select name="service" required>
-            <option value="">Select a service…</option>
-            ${services.map((s) => `<option>${s}</option>`).join('')}
-          </select>
-        </label>
-        <label>City / area<input name="city" placeholder="e.g. Winter Park"></label>
-        <label>Preferred date<input name="date" type="date"></label>
-        <label class="full">Anything else we should know?<textarea name="message" rows="4" placeholder="Pet hair, stains, scratches you want looked at…"></textarea></label>
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      </div>
-      <button class="btn btn-primary btn-block" type="submit">Send Quote Request</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
+   <div id="quote" class="quote-form">
+  <h2>Quick Quote Form</h2>
+  <div id="5ba41c26-14bb-4e09-9675-04bb70860622-675062"></div>
+  <link rel="stylesheet" href="https://d3ey4dbjkt2f6s.cloudfront.net/assets/external/work_request_embed.css" media="screen" />
+  <script src="https://d3ey4dbjkt2f6s.cloudfront.net/assets/static_link/work_request_embed_snippet.js" clienthub_id="5ba41c26-14bb-4e09-9675-04bb70860622-675062" form_url="https://clienthub.getjobber.com/client_hubs/5ba41c26-14bb-4e09-9675-04bb70860622/public/work_request/embedded_work_request_form?form_id=675062"></script>
+</div>
   </div>
 </section>
 
