@@ -38,3 +38,4 @@ npm run deploy    # build + upload to Cloudflare
 5. Update the website link on the Google Business Profile, Facebook, Instagram and Jobber.
 
 Old URLs that changed are 301-redirected automatically (see `build.mjs` → `_redirects`).
+
