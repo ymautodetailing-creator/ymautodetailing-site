@@ -11,7 +11,7 @@ export const site = {
   // Keep this FALSE while the site lives on a *.pages.dev preview address.
   // While false, search engines are told not to index the copy, so it can't
   // compete with the live site. Flip to true when the real domain points here.
-  indexable: false,
+  indexable: true,
 
   phone: '(407) 779-9257',
   phoneHref: 'tel:+14077799257',
