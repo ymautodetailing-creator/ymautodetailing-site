@@ -47,12 +47,12 @@ ${hero({
         <div class="package-head">
           <img src="/images/crystal-700.webp" alt="System X Crystal+ ceramic coating" loading="lazy" width="120" height="120">
           <div>
-            <h3>System X Crystal+ <span class="accent">(2 Years)</span></h3>
+            <h3>System X Pro+ <span class="accent">(6 Years)</span></h3>
             <p class="turnaround">${icon.clock} Turnaround: approximately 1 day</p>
           </div>
         </div>
         <p class="starting">Starting at:</p>
-        ${tiers([800, 1000, 1200])}
+        ${tiers([800, 900, 1000])}
         <p>This package uses a high-quality ceramic coating that enhances gloss, adds durable paint protection, and offers self-cleaning properties that make maintenance easier for up to 3 years.</p>
         <h4>This service includes:</h4>
         ${checklist([...prep, 'Application of ceramic coating to paintwork', 'Headlights and taillights coated'])}
@@ -70,7 +70,7 @@ ${hero({
           </div>
         </div>
         <p class="starting">Starting at:</p>
-        ${tiers([1600, 1800, 2000])}
+        ${tiers([1600, 1700, 1800])}
         <p>This package features the best ceramic coating on the market that delivers intense gloss, superior slickness, and long-lasting paint protection. It's designed to enhance shine while maintaining exceptional durability and gloss retention over time.</p>
         <p>For matte paint or matte PPF, we use a specialized ceramic coating formulated to protect and preserve the original satin or matte finish without adding unwanted shine.</p>
         <h4>This service includes:</h4>
